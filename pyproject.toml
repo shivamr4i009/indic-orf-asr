@@ -12,6 +12,10 @@ dependencies = [
     "scipy",
     "soundfile",
     "pydantic",
+    "fastapi",
+    "python-multipart",
+    "uvicorn",
+    "httpx",
 ]
 
 [project.optional-dependencies]
@@ -21,3 +25,6 @@ dev = ["pytest"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.vercel]
+entrypoint = "app.main:app"

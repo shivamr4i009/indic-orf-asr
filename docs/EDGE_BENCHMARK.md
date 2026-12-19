@@ -5,8 +5,8 @@ Measured locally on CPU over a representative 512-dim acoustic encoder FFN block
 
 | Precision Variant | Size (MB) | Mean Latency (ms) | Speedup vs FP32 | Max Output Diff | Cosine Sim |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| FP32 | 8.012 | 2.477 | 1.00x | 0.00000 | 1.00000 |
-| Dynamic-INT8 | 2.013 | 0.806 | 3.07x | 0.02279 | 0.99964 |
+| FP32 | 8.012 | 2.439 | 1.00x | 0.00000 | 1.00000 |
+| Dynamic-INT8 | 2.013 | 0.849 | 2.87x | 0.02279 | 0.99964 |
 
 ## 2. Store-and-Forward Rural Bandwidth Estimates
 Comparing 16 kHz 16-bit PCM WAV uploads against 16 kbps Opus and on-device VAD silence trimming:
