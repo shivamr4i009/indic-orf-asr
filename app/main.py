@@ -151,13 +151,13 @@ async def api_full_orf(
             resp = await client.post(
                 GROQ_STT_URL,
                 headers={"Authorization": f"Bearer {api_key}"},
-                data=[
-                    ("model", GROQ_ASR_MODEL),
-                    ("language", language),
-                    ("temperature", "0"),
-                    ("response_format", "verbose_json"),
-                    ("timestamp_granularities[]", "word"),
-                ],
+                data={
+                    "model": GROQ_ASR_MODEL,
+                    "language": language,
+                    "temperature": "0",
+                    "response_format": "verbose_json",
+                    "timestamp_granularities[]": "word",
+                },
                 files={"file": (file.filename or f"live{suffix}", content)},
             )
         elapsed = round(time.perf_counter() - t0, 3)
