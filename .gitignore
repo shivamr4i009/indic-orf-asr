@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local environments & secrets
+.venv/
+.env
+
+# Audio datasets & model weights (never track in Git)
+data/raw/
+data/processed/
+*.wav
+*.mp3
+*.flac
+*.pt
+*.pth
+*.onnx
+*.bin
