@@ -1,0 +1,91 @@
+{
+  "target_text": "राम किताब पढ़ता है",
+  "hypothesis_text": "ो  0 0 000 00 0 0",
+  "total_target_words": 4,
+  "words_correct": 0,
+  "reading_accuracy": 0.0,
+  "audio_duration_sec": 5.0,
+  "wcpm": 0.0,
+  "reading_level": "EMERGENT",
+  "miscue_counts": {
+    "SUBSTITUTION": 4,
+    "OMISSION": 0,
+    "INSERTION": 3,
+    "REPETITION": 0,
+    "PARTIAL_WORD": 0,
+    "SELF_CORRECTION": 0,
+    "HESITATION": 0
+  },
+  "events": [
+    {
+      "event_type": "INSERTION",
+      "target_index": null,
+      "target_word": null,
+      "spoken_word": "ो",
+      "start_sec": null,
+      "end_sec": null,
+      "pause_before_sec": null,
+      "gop_confidence": null
+    },
+    {
+      "event_type": "INSERTION",
+      "target_index": null,
+      "target_word": null,
+      "spoken_word": "0",
+      "start_sec": null,
+      "end_sec": null,
+      "pause_before_sec": null,
+      "gop_confidence": null
+    },
+    {
+      "event_type": "INSERTION",
+      "target_index": null,
+      "target_word": null,
+      "spoken_word": "0",
+      "start_sec": null,
+      "end_sec": null,
+      "pause_before_sec": null,
+      "gop_confidence": null
+    },
+    {
+      "event_type": "SUBSTITUTION",
+      "target_index": 0,
+      "target_word": "राम",
+      "spoken_word": "000",
+      "start_sec": 1.4257,
+      "end_sec": 2.9719,
+      "pause_before_sec": 0.0,
+      "gop_confidence": 0.0042
+    },
+    {
+      "event_type": "SUBSTITUTION",
+      "target_index": 1,
+      "target_word": "किताब",
+      "spoken_word": "00",
+      "start_sec": 3.2129,
+      "end_sec": 4.0161,
+      "pause_before_sec": 0.241,
+      "gop_confidence": 0.0463
+    },
+    {
+      "event_type": "SUBSTITUTION",
+      "target_index": 2,
+      "target_word": "पढ़ता",
+      "spoken_word": "0",
+      "start_sec": 4.1566,
+      "end_sec": 4.9398,
+      "pause_before_sec": 0.1405,
+      "gop_confidence": 0.017
+    },
+    {
+      "event_type": "SUBSTITUTION",
+      "target_index": 3,
+      "target_word": "है",
+      "spoken_word": "0",
+      "start_sec": 4.9398,
+      "end_sec": 4.9799,
+      "pause_before_sec": 0.0,
+      "gop_confidence": 0.003
+    }
+  ]
+}
